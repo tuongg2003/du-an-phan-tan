@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { useCart } from "../context/CartContext.jsx";
 import { formatPrice } from "../data/menuItems.js";
-import FoodArt from "../components/FoodArt.jsx";
 
 export default function CartPage() {
   const { items, total, updateQuantity, removeItem } = useCart();
@@ -30,7 +29,13 @@ export default function CartPage() {
           <div className="cart-items">
             {items.map((item) => (
               <article className="cart-item" key={item.id}>
-                <FoodArt item={item} className="cart-item-art" />
+                <img
+                  className="cart-item-image"
+                  src={item.image}
+                  alt={item.name}
+                  loading="lazy"
+                  decoding="async"
+                />
                 <div className="cart-item-info">
                   <span className="food-category">{item.category}</span>
                   <h2>{item.name}</h2>

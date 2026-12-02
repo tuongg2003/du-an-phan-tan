@@ -22,9 +22,9 @@ export default function MenuSection({ compact = false }) {
     <section className="menu-section" id="thuc-don">
       <div className="section-heading">
         <div>
-          <span className="eyebrow">Tươi ngon mỗi ngày</span>
-          <h2>Món ngon nhà làm</h2>
-          <p>Chọn món bạn yêu thích, Bếp Nhà chuẩn bị thật chu đáo.</p>
+          <span className="eyebrow">Tinh hoa Bắc Kạn</span>
+          <h2>Đặc sản địa phương</h2>
+          <p>Khám phá hương vị núi rừng qua những món ngon truyền thống.</p>
         </div>
         {!compact && (
           <label className="search-field">

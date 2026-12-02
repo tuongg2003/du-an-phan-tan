@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { menuItems } from "../data/menuItems.js";
 
 const CartContext = createContext(null);
 const STORAGE_KEY = "bep-nha-cart";
@@ -8,12 +9,17 @@ function readCart() {
     const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
     if (!Array.isArray(stored)) return [];
 
-    return stored.filter(
-      (item) =>
-        Number.isInteger(item.id) &&
-        Number.isInteger(item.quantity) &&
-        item.quantity > 0,
-    );
+    return stored.flatMap((storedItem) => {
+      const menuItem = menuItems.find((item) => item.id === storedItem.id);
+      if (
+        !menuItem ||
+        !Number.isInteger(storedItem.quantity) ||
+        storedItem.quantity <= 0
+      ) {
+        return [];
+      }
+      return [{ ...menuItem, quantity: storedItem.quantity }];
+    });
   } catch {
     return [];
   }

@@ -1,6 +1,5 @@
 import { useCart } from "../context/CartContext.jsx";
 import { formatPrice } from "../data/menuItems.js";
-import FoodArt from "./FoodArt.jsx";
 
 export default function FoodCard({ item }) {
   const { addItem } = useCart();
@@ -8,7 +7,13 @@ export default function FoodCard({ item }) {
   return (
     <article className="food-card">
       <div className="food-image-wrap">
-        <FoodArt item={item} className="food-image" />
+        <img
+          className="food-photo"
+          src={item.image}
+          alt={item.name}
+          loading="lazy"
+          decoding="async"
+        />
         {item.label && <span className="food-label">{item.label}</span>}
       </div>
       <div className="food-card-content">

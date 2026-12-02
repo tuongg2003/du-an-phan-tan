@@ -7,15 +7,15 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero-content">
           <div className="hero-copy">
-            <span className="hero-kicker">Bữa ngon, niềm vui trọn vẹn</span>
+            <span className="hero-kicker">Hương vị núi rừng Đông Bắc</span>
             <h1>
-              Món nhà nấu,
+              Đặc sản Bắc Kạn,
               <br />
-              <em>ấm lòng mỗi ngày.</em>
+              <em>đậm vị quê nhà.</em>
             </h1>
             <p>
-              Nguyên liệu tươi ngon, công thức thân quen và chút yêu thương
-              trong từng món ăn.
+              Khám phá cá nướng Ba Bể, miến dong Na Rì và những món ngon truyền
+              thống của người Tày.
             </p>
             <Link className="primary-button" to="/menu">
               Khám phá thực đơn <span aria-hidden="true">→</span>
@@ -30,24 +30,8 @@ export default function HomePage() {
           <div
             className="hero-visual"
             role="img"
-            aria-label="Minh họa bữa cơm nhà với món ăn tươi ngon"
-          >
-            <div className="hero-table">
-              <span className="hero-plate hero-plate-main" aria-hidden="true">
-                🍚
-              </span>
-              <span className="hero-plate hero-plate-side" aria-hidden="true">
-                🥗
-              </span>
-              <span className="hero-plate hero-plate-small" aria-hidden="true">
-                🍲
-              </span>
-            </div>
-            <div className="hero-sticker">
-              <span>Vị ngon</span>
-              <strong>như nhà</strong>
-            </div>
-          </div>
+            aria-label="Phong cảnh hồ Ba Bể, Bắc Kạn"
+          />
         </div>
         <div className="hero-decoration" aria-hidden="true" />
       </section>
